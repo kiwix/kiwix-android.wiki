@@ -6,4 +6,6 @@ Before contributing to our project, please have a look at [these instructions](h
 
 If you want realtime help outside of the GCI site feel free to ask on http://chat.kiwix.org/ or http://kiwixoffline.slack.com/ and we will try to answer as quickly as possible.
 
+Have fun and enjoy the learning experience!
+
 ![A detailed view of a Kiwix page - ZMcCune (WMF) - CC BY-SA 4.0](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kiwix_page_view.jpg/1280px-Kiwix_page_view.jpg)
