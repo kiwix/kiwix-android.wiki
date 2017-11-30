@@ -6,6 +6,9 @@ Before contributing to our project, please have a look at [these instructions](h
 
 **Be sure to select kiwixDebug as your buildVariant in the bottom left of Android Studio unless otherwise specified.**
 
+**We have a suite of tests that should be run before submitting a pull request. They are located in src/androidTestKiwixjava/org.../tests/ and they can be run by right clicking and selecting run tests**
+
+
 Once you have your feature/fix ready on your fork submit a pull request and post the link in the GCI interface marking the task for review.
 
 If you want realtime help outside of the GCI site feel free to ask on http://chat.kiwix.org/ or http://kiwixoffline.slack.com/ and we will try to answer as quickly as possible.
