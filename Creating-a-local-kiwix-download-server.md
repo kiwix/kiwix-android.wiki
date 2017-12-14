@@ -11,7 +11,7 @@ There are plenty of web servers to choose from. Suggestions include `kiwix-serve
 1. `test.zim.meta4`
 1. `testzim.zim`
 
-## Locations for the files:
+## Locations for the files
 `library_zim.xml` -> in `/library/` which mirrors http://download.kiwix.org/library/
 The other files are a pair and often go in a common folder. `library_zim.xml` needs to contain the URL to the .meta4 file, in turn that refers to the zim file.
 # Creating suitable files
