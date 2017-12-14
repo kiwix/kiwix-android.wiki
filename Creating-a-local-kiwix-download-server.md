@@ -3,21 +3,24 @@ Kiwix is able to download content from a download server. When we release the ap
 # Testing downloads on a local network
 For testing purposes we have a build flavour that uses a local minimal replica of the main download server. This wiki page explains what's involved to create a local 'download' server. It doesn't have the full functionality or the full range of content, although you're welcome to expand its capabilities and content, they're beyond the scope of this wiki page.
 # MVP for testing
-The minimum viable product in terms of a download server consists of a web server, configured to listen on port 80 (the default http port) and 3 files:
-1. library.xml
-1. test.zim.meta4
-1. testzim.zim
+The minimum viable product in terms of a download server consists of a web server, configured to listen on port 80 (the default http port) and 3 files.
+## Possible web servers
+There are plenty of web servers to choose from. Suggestions include `kiwix-serve`, Apache Web Server, and nginx.
+## The 3 essential files
+1. `library_zim.xml`
+1. `test.zim.meta4`
+1. `testzim.zim`
 
 ## Locations for the files:
-`library.xml` -> in `/library/` which mirrors http://download.kiwix.org/library/
-The other files are a pair and often go in a common folder. `library.xml` needs to contain the URL to both files.
+`library_zim.xml` -> in `/library/` which mirrors http://download.kiwix.org/library/
+The other files are a pair and often go in a common folder. `library_zim.xml` needs to contain the URL to the .meta4 file, in turn that refers to the zim file.
 # Creating suitable files
 We can create files ourselves. Alternatively, and perhaps more practically, we can use some of the existing files from http://download.kiwix.org/ as a template and edit these.
 
 * Details of what to edit TBC
 * Tools to generate files also TBC
 
-## Structure of each entry in `library.xml`
+## Structure of each entry in `library_zim.xml`
 
 ```
 <library version="20110515">
