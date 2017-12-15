@@ -18,7 +18,7 @@ The other files are a pair and often go in a common folder. `library_zim.xml` ne
 We can create files ourselves. Alternatively, and perhaps more practically, we can use some of the existing files from http://download.kiwix.org/ as a template and edit these.
 
 * Details of what to edit TBC
-* Tools to generate files also TBC
+* Tools to generate files: `kiwix-manage` and `kiwix-install`.
 
 # How kiwix-android uses the information and downloads files
 Kiwix-Android first downloads the `library_zim.xml` file. This can be quite large, currently it has over 2300 items listed each includes attributes about the content. The user can choose to download individual items, these are listed in the `DOWNLOADING` tab in the GUI while being downloaded. Several can be downloaded in parallel. 
