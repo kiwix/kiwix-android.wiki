@@ -6,10 +6,10 @@ For testing purposes we have a build flavour that uses a local minimal replica o
 The minimum viable product in terms of a download server consists of a web server, configured to listen on port 80 (the default http port) and 3 files.
 ## Possible web servers
 There are plenty of web servers to choose from. Suggestions include `kiwix-serve`, Apache Web Server, and nginx.
-## The 3 essential files
-1. `library_zim.xml`
-1. `test.zim.meta4`
-1. `testzim.zim`
+## 3 related files
+1. `library_zim.xml` contains the master list of files available from this server,
+1. `test.zim.meta4` contains meta-data about a particular ZIM file (containing content),
+1. `test.zim` the file containing the content.
 
 ## Locations for the files
 `library_zim.xml` -> in `/library/` which mirrors http://download.kiwix.org/library/
@@ -20,6 +20,13 @@ We can create files ourselves. Alternatively, and perhaps more practically, we c
 * Details of what to edit TBC
 * Tools to generate files also TBC
 
+# How kiwix-android uses the information and downloads files
+Kiwix-Android first downloads the `library_zim.xml` file. This can be quite large, currently it has over 2300 items listed each includes attributes about the content. The user can choose to download individual items, these are listed in the `DOWNLOADING` tab in the GUI while being downloaded. Several can be downloaded in parallel. 
+
+* The app uses the `url` for the `.meta4` file listed, strips the `.meta4` suffix from the URL and then requests that file directly (rather than downloading the meta4 file to parse its contents to identify the zim file to download). 
+* This shortcut means the zim file and the meta4 filenames need to match apart from the extra `.meta4` suffix - otherwise the download of the ZIM file will fail.
+* Given this information, potentially the .meta4 files aren't needed for a MVP :)
+ 
 ## Structure of each entry in `library_zim.xml`
 
 ```
