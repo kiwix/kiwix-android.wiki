@@ -86,5 +86,7 @@ size="4886095"/>
   </file>
 </metalink>
 ```
+# Samples and examples
+We have a small repo of test files available at https://github.com/kiwix/testfiles
 # Additional information
 https://github.com/kiwix/kiwix-android/issues/227
