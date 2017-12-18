@@ -5,7 +5,10 @@ For testing purposes we have a build flavour that uses a local minimal replica o
 # MVP for testing
 The minimum viable product in terms of a download server consists of a web server, configured to listen on port 80 (the default http port) and 3 files.
 ## Possible web servers
-There are plenty of web servers to choose from. Suggestions include `kiwix-serve`, Apache Web Server, and nginx.
+There are plenty of web servers to choose from. Suggestions include `kiwix-serve`, Apache Web Server, and `nginx`.
+
+I've chosen to use `nginx` and used the following article as a guide https://www.raspberrypi.org/documentation/remote-access/web-server/nginx.md
+
 ## 3 related files
 1. `library_zim.xml` contains the master list of files available from this server,
 1. `test.zim.meta4` contains meta-data about a particular ZIM file (containing content),
