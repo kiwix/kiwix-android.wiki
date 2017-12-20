@@ -27,6 +27,8 @@ Here's an example, reproduced from http://wiki.kiwix.org/wiki/Kiwix-manage
 
 `kiwix-manage /var/www/html/library_zim.xml add /var/www/html/zim/test.zim`
 
+Note: `sudo` access is needed by default when writing files to /var/www/html/... 
+
 # How kiwix-android uses the information and downloads files
 Kiwix-Android first downloads the `library_zim.xml` file. This can be quite large, currently it has over 2300 items listed each includes attributes about the content. The user can choose to download individual items, these are listed in the `DOWNLOADING` tab in the GUI while being downloaded. Several can be downloaded in parallel. 
 
