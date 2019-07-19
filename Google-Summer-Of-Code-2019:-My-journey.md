@@ -60,7 +60,7 @@ At this point, we have successfully figured out that,
 
 ***
 
-##### Week 5:
+#### Week 5:
 * In week 5, I started observing other android apps with wifi hotspot feature that how we can improve our app.
 * Implemented a Foreground service for the hotspot.
 * Added Hotspot service that will be used to run the hotspot and the foreground notification will not be dismissable unless hotspot is turned off. 
@@ -79,7 +79,7 @@ At this point, we have successfully figured out that,
 
 #### Week 7:
 * Worked on making our demo server capable of displaying an HTML file.
-* Implemented the feature to host and display an HTML file in Spotserve.
+* Implemented the feature to host and display an HTML file in Spotserve. Here's the [branch](https://github.com/iadeelzafar/Spotserve/tree/uploadHtml).
 * Worked on hosting the HTML page from within the ZIM File in kiwix-android app on the server.
 
 ***
