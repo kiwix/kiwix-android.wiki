@@ -41,4 +41,52 @@ Now, I had to work on a demo http server hosted on wifi hotspot to check if this
 At this point, we have successfully figured out that,
 * **We can host a web server using our android device's wifi-hotspot i.e. wireless access point.**
 * **Other devices can access the server by connecting to our device's hotspot.**
+
+***
+#### Week 3:
+* In week 3, I did research on a number of things related to the project
+* Explored kiwix-serve, tried to understand it's codebase and how it works.
+* Explored kiwix-lib and how the JNI classes are integrated.
+* Looked into [issue#138](https://github.com/kiwix/kiwix-lib/issues/138) and how it could be solved.
+* I also had semester final exams during this week so gave project a little lesser time during this period.
+
+***
+
+#### Week 4:
+* In week 4, I researched on how we can add a hostname to our wifi hotspot ip address and how to resolve it on client devices.
+* Compared and looked at different solutions that were implemented in windows using DNS Forwarding and setting up a local dns server, on Linux,on android using Avahi local and Zeroconf with help of patches.
+* Tried working with different android apps that work with DNS servers to look for our use-case.
+* Came to a conclusion that we can't proceed with DNS on Android due to no resource available in the Android's SDK and also negligible resources related to our use-case ever implemented in android.
+
+***
+
+##### Week 5:
+* In week 5, I started observing other android apps with wifi hotspot feature that how we can improve our app.
+* Implemented a Foreground service for the hotspot.
+* Added Hotspot service that will be used to run the hotspot and the foreground notification will not be dismissable unless hotspot is turned off. 
+* Built foreground notification for both v <O and >O.
+* Fixed a number of bugs related to wifi hotspot.
+
+***
+
+#### Week 6:
+* Worked on "Creating new wifi configuration for the hotspot" and "restoring old wifi configuration".
+* Implemented this feature for devices<API 26.
+* Worked on showing hotspot details for devices<API 26.
+* Fixed a number of bugs related to wifi hotspot.
+
+***
+
+#### Week 7:
+* Worked on making our demo server capable of displaying an HTML file.
+* Implemented the feature to host and display an HTML file in Spotserve.
+* Worked on hosting the HTML page from within the ZIM File in kiwix-android app on the server.
+
+***
+
+#### Week 8:
+* Integrating the demo server in kiwix-android app.
+* Fixed a number of bugs in the previous code written for Spotserve for this new [branch](https://github.com/iadeelzafar/kiwix-android/commits/iadeelzafar/demo-server).
+* Added new features to make the process more smooth for the user i.e. custom dialog, used handlers, etc.
+* Structured all the code for webserver to make it reusable.
 ***
