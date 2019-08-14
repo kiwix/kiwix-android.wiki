@@ -2,6 +2,12 @@ The master branch is built and tested daily. As well as this pull requests are t
 
 At the moment basic instrumentation tests are in place to test key user interactions and these can be run locally in Android Studio with a physical device/emulator or in the cloud.
 
+The app can be tested with Android Monkey. Here are example command lines to test the main app and one of the custom apps.
+
+`adb shell monkey -p org.kiwix.kiwixmobile --monitor-native-crashes -c android.intent.category.MONKEY -v 3300 -s 1`
+
+`adb shell monkey -p org.kiwix.kiwixcustomphet --monitor-native-crashes -c android.intent.category.MONKEY -v 3300 -s 1`
+
 Some areas that we need to improve are:
 
 * Testing of custom apps
