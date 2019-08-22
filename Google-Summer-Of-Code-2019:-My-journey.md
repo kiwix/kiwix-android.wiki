@@ -112,7 +112,7 @@ At this point, we have successfully figured out that,
 ***
 
 #### Week 11 & Week 12:
-* Fixed many bugs in the PR related to wifi-hotspot feature, ip detection, foreground notification, etc.
+* Fixed many bugs related to wifi-hotspot feature, ip detection, foreground notification, etc.
 * Fixed new layout.
 * Added many improvements in the code as suggested by reviewers on [my PR](https://github.com/kiwix/kiwix-android/pull/1327).
 * Created [PROJECT REPORT](https://gist.github.com/iadeelzafar/a70219ee50e22a1f1c238dc1983af233).
