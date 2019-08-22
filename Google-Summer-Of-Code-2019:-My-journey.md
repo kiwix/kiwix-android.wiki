@@ -89,4 +89,32 @@ At this point, we have successfully figured out that,
 * Fixed a number of bugs in the previous code written for Spotserve for this new [branch](https://github.com/iadeelzafar/kiwix-android/commits/iadeelzafar/demo-server).
 * Added new features to make the process more smooth for the user i.e. custom dialog, used handlers, etc.
 * Structured all the code for webserver to make it reusable.
+
 ***
+
+#### Week 9:
+* Completed hosting the main page of a ZIM File on the demo server within the kiwix-android app.
+* Fixed a number of bugs in the branch and refactored all code.
+* Started working again on the [iadeelzafar/wifi-hotspot branch](https://github.com/kiwix/kiwix-android/tree/iadeelzafar/wifi-hotspot). Removed all unnecessary code related to demo-server.
+* Integrated some dummy code for starting/stopping the server.
+* Removed the feature for turning on hotspot programmatically for devices with API<26.
+* Added a custom dialog to turn on hotspot for API<26.
+
+***
+
+#### Week 10:
+* Implemented the new layout i.e. showing the list of ZIM files available on device and allowing the user to select those files.
+* Getting the file paths of the selected files.
+* Added [my PR](https://github.com/kiwix/kiwix-android/pull/1327)
+* Integrated kiwix-serve with our feature.
+* At this point, I started working on the review suggestions on my PR.
+
+***
+
+#### Week 11 & Week 12:
+* Fixed many bugs in the PR related to wifi-hotspot feature, ip detection, foreground notification, etc.
+* Fixed new layout.
+* Added many improvements in the code as suggested by reviewers on [my PR](https://github.com/kiwix/kiwix-android/pull/1327).
+* Created [PROJECT REPORT](https://gist.github.com/iadeelzafar/a70219ee50e22a1f1c238dc1983af233).
+
+
